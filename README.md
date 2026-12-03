@@ -4,6 +4,10 @@
 
 Proyecto educativo de visión por computadora con Python, TensorFlow y Keras. El objetivo es distinguir manzanas y naranjas y visualizar el funcionamiento de una CNN.
 
+## Caso de estudio interactivo
+
+[Explorar el proyecto, simuladores y resultados](https://cnn-fruit-classifier.netlify.app/)
+
 ## Material audiovisual
 - [Exposición IFTS 24: redes convolucionales desde cero](https://www.youtube.com/watch?v=tdz72eWVvQk)
 - [Construcción del clasificador en Python](https://www.youtube.com/watch?v=avgReYQDIl8)
