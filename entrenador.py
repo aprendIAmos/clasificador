@@ -63,8 +63,8 @@ y_train = y_train[indices_train]
 
 # mezclar datos de test
 indices_test = np.random.permutation(len(X_test))
-X_test = X_train[indices_test]
-y_test = y_train[indices_test]
+X_test = X_test[indices_test]
+y_test = y_test[indices_test]
 
 # normalizar las imágenes
 X_train = X_train.astype(float) / 255
